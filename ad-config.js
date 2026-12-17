@@ -137,6 +137,21 @@ window.QINGJIAO_ADS = {
         "width": 728,
         "height": 90
       }
+    },
+    "wall.qingjiaolab.com": {
+      "websiteId": 6288478,
+      "format": "Native Banner (4:1) + Banner (728x90)",
+      "preferredSlot": "bottom",
+      "fallbackSlot": "bottom",
+      "scriptSrc": "https://bauval.org/21/c237983f3575074e7230bab3c4c1c43e",
+      "containerId": "container-c237983f3575074e7230bab3c4c1c43e",
+      "banner": {
+        "slot": "banner",
+        "key": "8413dfd424367ac2842ca885ab196a68",
+        "scriptSrc": "https://bauval.org/22/8413dfd424367ac2842ca885ab196a68",
+        "width": 728,
+        "height": 90
+      }
     }
   },
   "excludedDomains": [
