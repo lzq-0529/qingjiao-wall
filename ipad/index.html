@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-mode="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+
+    <meta name="description" content="Hand-picked 4:3 and 3:2 wallpapers tailored for iPad Pro, iPad Air, and tablets — sunlit minimalist architecture, botanical glasshouse art, and museum CC0 paintings." />
+    <meta name="keywords" content="4K wallpapers, free live wallpapers, MP4 desktop background, iPad wallpapers, iPhone lock screen wallpapers, NASA 4K space wallpapers, CC0 museum art wallpapers" />
+    <meta name="author" content="QingJiao Lab" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://wall.qingjiaolab.com/ipad" />
+    <meta property="og:title" content="Free iPad &amp; Tablet 4:3 Retina Wallpapers | QingJiao Walls" />
+    <meta property="og:description" content="Hand-picked 4:3 and 3:2 wallpapers tailored for iPad Pro, iPad Air, and tablets — sunlit minimalist architecture, botanical glasshouse art, and museum CC0 paintings." />
+    <meta property="og:image" content="https://wall.qingjiaolab.com/ai/full/desktop-white-ceramic-waves.jpg" />
+    <meta property="og:site_name" content="QingJiao Walls" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://wall.qingjiaolab.com/ipad" />
+    <meta name="twitter:title" content="Free iPad &amp; Tablet 4:3 Retina Wallpapers | QingJiao Walls" />
+    <meta name="twitter:description" content="Hand-picked 4:3 and 3:2 wallpapers tailored for iPad Pro, iPad Air, and tablets — sunlit minimalist architecture, botanical glasshouse art, and museum CC0 paintings." />
+    <meta name="twitter:image" content="https://wall.qingjiaolab.com/ai/full/desktop-white-ceramic-waves.jpg" />
+
+    <link rel="canonical" href="https://wall.qingjiaolab.com/ipad" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+    <title>Free iPad &amp; Tablet 4:3 Retina Wallpapers | QingJiao Walls</title>
+
+    <style>
+      /* Crisp Pure-White Light Theme (Default) */
+      :root {
+        --color-bg-primary: #ffffff;
+        --color-bg-secondary: #f8fafc;
+        --color-bg-card: #ffffff;
+        --color-bg-hover: #f1f5f9;
+        --color-bg-modal: rgba(15, 23, 42, 0.56);
+        --color-text-primary: #0f172a;
+        --color-text-secondary: #475569;
+        --color-text-muted: #94a3b8;
+        --color-border: #e2e8f0;
+        --color-accent: #2563eb;
+        --color-accent-hover: #1d4ed8;
+        --color-success: #10b981;
+        --color-warning: #f59e0b;
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 16px;
+        --radius-xl: 24px;
+        --radius-full: 9999px;
+        --transition-fast: 150ms ease;
+        --transition-slow: 350ms ease;
+        --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+        --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.07);
+        --shadow-lg: 0 12px 36px rgba(15, 23, 42, 0.12);
+        --shadow-xl: 0 20px 60px rgba(15, 23, 42, 0.18);
+      }
+
+      [data-theme='dark'] {
+        --color-bg-primary: #0f0f1a;
+        --color-bg-secondary: #1a1a2e;
+        --color-bg-card: #1e1e32;
+        --color-bg-hover: #2a2a42;
+        --color-bg-modal: rgba(0, 0, 0, 0.8);
+        --color-text-primary: #f8f9fa;
+        --color-text-secondary: #a0a0b0;
+        --color-text-muted: #6c6c7c;
+        --color-border: #2a2a42;
+        --color-accent: #818cf8;
+        --color-accent-hover: #a5b4fc;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: clip;
+        scrollbar-gutter: stable;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--color-text-primary);
+        background-color: var(--color-bg-primary);
+        transition:
+          background-color var(--transition-slow),
+          color var(--transition-slow);
+        min-height: 100vh;
+        overflow-x: clip;
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+
+      body.modal-open {
+        position: fixed;
+        width: 100%;
+        overflow: hidden;
+      }
+
+      #app {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      body[data-wallpaper-fallback] #app,
+      body[data-wallpaper-fallback] .app {
+        min-height: 0;
+      }
+
+      body[data-wallpaper-fallback] .main-content {
+        flex: 0;
+      }
+
+      html[data-static-page] .card-image img {
+        opacity: 1;
+      }
+
+      html[data-static-page] .image-skeleton,
+      html[data-static-page] .image-error {
+        display: none;
+      }
+
+      .seo-noscript {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 32px 20px;
+        color: var(--color-text-primary);
+      }
+
+      .seo-noscript h1 {
+        font-size: 28px;
+        margin-bottom: 12px;
+      }
+
+      .seo-noscript p {
+        color: var(--color-text-secondary);
+        margin-bottom: 16px;
+      }
+
+      .seo-noscript a {
+        color: var(--color-accent);
+        text-decoration: none;
+      }
+
+      .skeleton-shimmer {
+        animation: shimmer 1.5s infinite;
+      }
+
+      @keyframes shimmer {
+        0% {
+          transform: translateX(-100%);
+        }
+        100% {
+          transform: translateX(100%);
+        }
+      }
+    </style>
+
+    <link rel="preconnect" href="https://wall-cdn.qingjiaolab.com" crossorigin />
+    <link rel="preconnect" href="https://images-assets.nasa.gov" crossorigin />
+    <link rel="preconnect" href="https://openaccess-cdn.clevelandart.org" crossorigin />
+    <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin />
+
+    <!-- Default to Crisp Pure-White Light Theme on First Paint -->
+    <script>
+      ;(function () {
+        const THEME_MODES = { LIGHT: 'light', DARK: 'dark', SYSTEM: 'system', AUTO: 'auto' }
+        const THEMES = { LIGHT: 'light', DARK: 'dark' }
+        function getThemeByTime() {
+          const hour = new Date().getHours()
+          return hour >= 6 && hour < 18 ? THEMES.LIGHT : THEMES.DARK
+        }
+        function getThemeBySystem() {
+          if (typeof window !== 'undefined' && window.matchMedia) {
+            return window.matchMedia('(prefers-color-scheme: dark)').matches ? THEMES.DARK : THEMES.LIGHT
+          }
+          return THEMES.LIGHT
+        }
+        function computeTheme(mode) {
+          switch (mode) {
+            case THEME_MODES.LIGHT:
+              return THEMES.LIGHT
+            case THEME_MODES.DARK:
+              return THEMES.DARK
+            case THEME_MODES.SYSTEM:
+              return getThemeBySystem()
+            case THEME_MODES.AUTO:
+              return getThemeByTime()
+            default:
+              return THEMES.LIGHT
+          }
+        }
+        let savedMode = null
+        let legacyTheme = null
+        try {
+          savedMode = localStorage.getItem('wallpaper-gallery-theme-mode')
+          legacyTheme = localStorage.getItem('wallpaper-gallery-theme')
+        } catch (e) {}
+        const themeMode =
+          savedMode && Object.values(THEME_MODES).includes(savedMode)
+            ? savedMode
+            : legacyTheme && Object.values(THEMES).includes(legacyTheme)
+              ? legacyTheme
+              : THEME_MODES.LIGHT
+        const theme = computeTheme(themeMode)
+        document.documentElement.setAttribute('data-theme-mode', themeMode)
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.style.colorScheme = theme
+      })()
+    </script>
+    <script type="module" crossorigin src="/assets/js/index-Dicvurr9.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/js/vue-DsHTfkwO.js">
+    <link rel="modulepreload" crossorigin href="/assets/js/gsap-Bc0iluX2.js">
+    <link rel="modulepreload" crossorigin href="/assets/js/vant-D4D8rpqF.js">
+    <link rel="stylesheet" crossorigin href="/assets/css/index-C6HBEGvu.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://wall.qingjiaolab.com/#website","name":"QingJiao Walls","url":"https://wall.qingjiaolab.com/","inLanguage":"en"},{"@type":"CollectionPage","@id":"https://wall.qingjiaolab.com/ipad#page","name":"Free iPad \u0026 Tablet 4:3 Retina Wallpapers | QingJiao Walls","description":"Hand-picked 4:3 and 3:2 wallpapers tailored for iPad Pro, iPad Air, and tablets — sunlit minimalist architecture, botanical glasshouse art, and museum CC0 paintings.","url":"https://wall.qingjiaolab.com/ipad","inLanguage":"en","isPartOf":{"@id":"https://wall.qingjiaolab.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://wall.qingjiaolab.com/"},{"@type":"ListItem","position":2,"name":"iPad \u0026 Tablet Wallpapers","item":"https://wall.qingjiaolab.com/ipad"}]}]}</script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <section class="seo-noscript" data-page-fallback><h1>Free iPad &amp; Tablet 4:3 Retina Wallpapers | QingJiao Walls</h1><p>Hand-picked 4:3 and 3:2 wallpapers tailored for iPad Pro, iPad Air, and tablets — sunlit minimalist architecture, botanical glasshouse art, and museum CC0 paintings.</p></section>
+    <script src="/ad-config.js" defer></script>
+  </body>
+</html>
