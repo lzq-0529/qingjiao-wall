@@ -178,7 +178,7 @@ window.QINGJIAO_ADS = {
     { host: 'img.qingjiaolab.com',   label: 'Image WASM', tag: 'AVIF·WebP' },
     { host: 'draw.qingjiaolab.com',  label: 'Excalidraw', tag: 'Diagrams' },
     { host: 'cyber.qingjiaolab.com', label: 'CyberChef', tag: '506 Ops' },
-    { host: 'wall.qingjiaolab.com',  label: '4K & Live Walls', tag: 'CC0·MP4' },
+    { host: 'wall.qingjiaolab.com',  label: '4K Wallpapers', tag: 'AI·CC0' },
     { host: 'global.qingjiaolab.com',label: 'QingJiao Redact', tag: 'Ad-Free Flagship', flagship: true }
   ];
 
